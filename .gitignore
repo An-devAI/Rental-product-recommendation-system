@@ -1,0 +1,39 @@
+# Data files (avoid pushing large datasets)
+data/*.csv
+data/*.xlsx
+data/*.json
+
+# Output files
+outputs/*.csv
+outputs/*.txt
+outputs/*.json
+
+# Python
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kaggle API token
+.kaggle/
